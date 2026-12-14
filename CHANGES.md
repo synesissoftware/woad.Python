@@ -1,7 +1,7 @@
 # woad.Python - Changes <!-- omit in toc -->
 
 
-## 0.1.0-alpha1 - 17th November 2026
+## 0.1.0-alpha1 - 15th December 2026
 
 * Added `BLINKING` and `BOLD`;
 * Portable colour policy (`colour_policy`, `refresh`, `supports_colour`, `seq_for`), including `TERM=dumb` and file attachment;
