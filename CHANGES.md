@@ -1,7 +1,7 @@
 # woad.Python - Changes <!-- omit in toc -->
 
 
-## 0.0.2 - 14th September 2026
+## 0.0.2 - 14th December 2026
 
 * packaging, documentation, and CI modernisation (canonical CI, **ruff**, helper scripts, **MANIFEST.in**);
 
