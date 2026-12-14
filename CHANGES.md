@@ -1,6 +1,13 @@
 # woad.Python - Changes <!-- omit in toc -->
 
 
+## 0.1.0-alpha1 - 15th December 2026
+
+* Added `BLINKING` and `BOLD`;
+* Portable colour policy (`colour_policy`, `refresh`, `supports_colour`, `seq_for`), including `TERM=dumb` and file attachment;
+* Windows virtual-terminal gating and mintty recognition are not in this alpha;
+
+
 ## 0.0.2 - 14th December 2026
 
 * packaging, documentation, and CI modernisation (canonical CI, **ruff**, helper scripts, **MANIFEST.in**);

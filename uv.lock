@@ -324,7 +324,7 @@ wheels = [
 
 [[package]]
 name = "woad"
-version = "0.0.2"
+version = "0.1.0a1"
 source = { editable = "." }
 
 [package.optional-dependencies]

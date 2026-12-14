@@ -2,7 +2,7 @@
 # the sdist/wheel on a range of Python versions.
 #
 # Created: 15th August 2026
-# Updated: 14th September 2026
+# Updated: 14th December 2026
 #
 
 name: Python package
@@ -51,18 +51,26 @@ jobs:
 
   build:
 
-    runs-on: ubuntu-latest
+    # 3.8 and 3.9 have no setup-python build for Ubuntu 26.04
+    # (ubuntu-latest). Those cells stay on ubuntu-24.04 so the 3.8 floor
+    # remains exercised.
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
+        os:
+          - ubuntu-latest
         python-version:
-          - "3.8"
-          - "3.9"
           - "3.10"
           - "3.11"
           - "3.12"
           - "3.13"
           - "3.14"
+        include:
+          - os: ubuntu-24.04
+            python-version: "3.8"
+          - os: ubuntu-24.04
+            python-version: "3.9"
 
     steps:
     - name: Checking out code
@@ -88,7 +96,7 @@ jobs:
         python -m pip install build
         python -m build
         python -m pip install dist/woad-*.whl
-        python -c "import woad; assert woad.__version__ == '0.0.2'; print(woad.__version__)"
+        python -c "import woad; assert woad.__version__ == '0.1.0-alpha1'; print(woad.__version__)"
 
   build-py27:
 
